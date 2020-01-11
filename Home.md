@@ -1,6 +1,6 @@
 Welcome to the ec2instancestartifstopped wiki!
 
-If you have EC2 isnstnace and as we know ec2 instance are monitored by cloudwatch. And cloudwatch provides following action that is "Reboot  and Stopped". We all know reboot means OS layer part which it takes reboot. But if hardware takes place we can define to stop instnace and instance to start comes in the picture.
+If you have EC2 isnstnace and as we know ec2 instance are monitored by cloudwatch. And cloudwatch provides following action that is "Reboot  and Stopped". We all know reboot means OS layer part which it takes reboot. But if hardware failure takes place then we can define to stop instnace and then instance to start requirement comes in the picture.
 
 Second: If cloudwatch is configured and we want to recieve notification then we can create SNS (AWS service) to send message. But glitch is it sends only instance id not instnace Name.
 
